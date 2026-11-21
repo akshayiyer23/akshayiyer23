@@ -1,34 +1,46 @@
 ## 👋 Hi, I'm Akshay
 
-I build AI agents and GTM systems for marketing and revenue teams. I study Business Analytics & Information Technology and Marketing at [Rutgers Business School](https://www.business.rutgers.edu/) and graduate in May 2027.
+I build **AI agents and GTM systems** for marketing and revenue teams. I study **Business Analytics & Information Technology** and **Marketing** at [Rutgers Business School](https://www.business.rutgers.edu/) and graduate in May 2027.
 
-My work sits where AI product management, GTM engineering, and marketing engineering meet. I take a manual workflow, build the system that runs it, and measure whether it works.
+My work sits where **AI product management**, **GTM engineering**, and **marketing engineering** meet. I take a manual workflow, build the system that runs it, and measure whether it works.
 
-### 💼 What I Work On
+---
 
-🧠 **AI PM Projects:** I build AI products with evals, clear trade-offs, and a human approval step.
-→ Example: SafeComments, an AI comment moderator I score on precision and recall against 200 hand-labeled comments. *(building)*
+## 💼 What I Work On
 
-⚙️ **GTM Engineering:** I build outbound engines that find buying signals, score leads in Python, and book meetings.
-→ Example: Hiring Signal Outbound, which got an 11.9% reply rate on its first 42 sends.
+- 🧠 **AI PM Projects:** I build AI products with **evals**, clear trade-offs, and a human approval step.
+  → *Example:* **SafeComments**, an AI comment moderator I score on precision and recall against 200 hand-labeled comments. *(building)*
 
-📈 **Marketing Engineering:** I build agents that track how AI assistants describe a brand and alert the team when that changes.
-→ Example: AI Visibility Engine. *(building)*
+- ⚙️ **GTM Engineering:** I build **outbound engines** that find buying signals, score leads in Python, and book meetings.
+  → *Example:* **Hiring Signal Outbound**, which got an 11.9% reply rate on its first 42 sends.
 
-🧩 **PM-as-a-Builder:** Each project ships with a PRD, a KPI table, an eval report, and a list of what I'd change in v2.
+- 📈 **Marketing Engineering:** I build agents that track how **AI assistants describe a brand** and alert the team when that changes.
+  → *Example:* **AI Visibility Engine**. *(building)*
 
-### 🚀 What I'm Currently Focused On
-- Evals for AI agents: precision, recall, groundedness, and cost per result
-- Multi-agent GTM workflows that connect to CRMs through MCP
+- 🧩 **PM-as-a-Builder:** Each project ships with a **PRD**, a **KPI table**, an **eval report**, and a list of what I'd change in v2.
 
-### 💡 My Product Philosophy
-I start with the user's problem and pick the AI second. If I can't measure a system, I don't call it done.
+---
+
+## 🚀 What I'm Currently Focused On
+
+- Building **evals for AI agents**: precision, recall, groundedness, and cost per result.
+- Building **multi-agent GTM workflows** that connect to CRMs through **MCP**.
+
+---
+
+## 💡 My Product Philosophy
+
+> "Start with the user's problem. Pick the AI second."
+
+For me, building AI products means I can't call a system done until I can **measure** it.
 
 - I talk to users before I write a prompt
 - I test on real data and publish the failures
 - I keep a human in the loop for anything that costs money or trust
 
-### 🛠️ Featured Work
+---
+
+## 🛠️ Featured Work
 
 **Shipped**
 
@@ -52,12 +64,23 @@ I start with the user's problem and pick the AI second. If I can't measure a sys
 | 🧪 DocDrift | Agent that runs code examples in API docs and flags the broken ones | AI PM, Agents |
 | 🔎 AI Feature Teardown | Breaks down one AI feature, then tests a prototype fix with real users | AI PM, UX, Trust |
 
-### 📜 Certifications
-Clay · Anthropic AI Fluency · Claude 101 · Profound Marketing Engineering *(in progress)*
+---
 
-### 🌱 Outside of Work
-I play drums and run my music channels like a small growth business: 111K followers across TikTok, Instagram, and YouTube with $0 in ads. I test a hook or format on each post and keep what spreads, the same loop I use for outbound copy and AEO content. I've also pitched and priced paid brand deals with Vic Firth and LANDR, so I know what it takes to turn a cold pitch into a signed partnership.
+## 📜 Certifications
 
-### 📬 Let's Connect
+- **Clay** · **Anthropic AI Fluency** · **Claude 101** · **Profound Marketing Engineering** *(in progress)*
+
+---
+
+## 🌱 Outside of Work
+
+I play drums and run my music channels like a small growth business: **111K followers** across TikTok, Instagram, and YouTube with **$0 in ads**. I test a hook or format on each post and keep what spreads, the same loop I use for outbound copy and AEO content.
+
+I've also pitched and priced **paid brand deals** with Vic Firth and LANDR, so I know what it takes to turn a cold pitch into a signed partnership.
+
+---
+
+## 📬 Let's Connect
+
 - 🌐 [LinkedIn](https://linkedin.com/in/akshay-iyer-ab64ba259)
 - ✉️ [Email](mailto:akshay.iyer10@gmail.com)
